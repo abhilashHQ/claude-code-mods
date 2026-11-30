@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-mods",
+  "owner": { "name": "abhilashHQ" },
+  "plugins": [
+    {
+      "name": "cache-status",
+      "source": "./cache-status",
+      "description": "Prompt cache warm/cold countdown and next-message cost above the prompt"
+    }
+  ]
+}
